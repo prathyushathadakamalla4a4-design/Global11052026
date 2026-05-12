@@ -90,4 +90,5 @@ public class Datepicker extends Totalglobal
       test = reports.createTest("Iconic trigger date should select sucessfully ");
 	    Assert.assertTrue(true);
  }
+ 
 }

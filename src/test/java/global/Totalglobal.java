@@ -26,7 +26,7 @@ public class Totalglobal {
  @BeforeTest
  public void Dreports() 
  {
-	 HeroReporter = new ExtentSparkReporter("D:\\Globalqa\\Icontrigger\\date4.html") ;
+	 HeroReporter = new ExtentSparkReporter("D:\\Globalqa\\Angular\\register2.html") ;
 	 reports = new ExtentReports();
 	reports.attachReporter(HeroReporter);
 	

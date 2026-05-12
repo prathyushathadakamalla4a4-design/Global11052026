@@ -3,15 +3,15 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="global.Datepicker">
+      <class name="global.Angular">
         <methods>
-          <include name="date3"/>
           <include name="launch"/>
           <include name="gettestresult"/>
           <include name="tearDown"/>
           <include name="Dreports"/>
+          <include name="all"/>
         </methods>
-      </class> <!-- global.Datepicker -->
+      </class> <!-- global.Angular -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
